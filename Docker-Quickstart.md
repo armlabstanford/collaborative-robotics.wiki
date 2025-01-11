@@ -1,4 +1,4 @@
-3<img src="https://github.com/user-attachments/assets/0caee06d-ad3e-4deb-a41a-f2852492f0c0" alt="Image" height=300px>
+<img src="https://github.com/user-attachments/assets/0caee06d-ad3e-4deb-a41a-f2852492f0c0" alt="Image" height=300px>
 
 
 Welcome to the Docker Quickstart! This tutorial should help you get up and running on Docker for the class for the locobot simulator.
