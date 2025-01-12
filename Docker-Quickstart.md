@@ -127,8 +127,10 @@ Documentation on this coming soon!!
     SOLUTION: This is the worst part of Docker. Packages do not persist when you have packages you want to add, and you exit out of the Dockerfile. Fortunately, here is how you can address it:
 
     1. Exit out of the container and add to the Dockerfile, and rebuild the Dockerfile (extra work). Then push that Dockerfile to the Docker hub.
-    2. [Fastest] Perform a `docker stop` and continually use that container. You can get the name of the container in `docker container list`.
+    2. [Fastest] Perform a `docker stop` and continually use that container. You can get the name of the container in `docker container list`. You can start the container again, but this makes sure the container progress is saved.
+    3. [Not Great] You can also commit the Docker image as seen in https://phoenixnap.com/kb/how-to-commit-changes-to-docker-image.
 
 
 # [Advanced] Adding to a Dockerfile
 
+Good news -- updating the Dockerfile only requires adding bash-like lines to the file. Check out https://github.com/armlabstanford/collaborative-robotics/blob/main/Docker/Dockerfile, where you can see a commented out command. We recommend to view the Dockerfile as an install script where you can add extra packages.
