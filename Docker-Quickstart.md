@@ -81,7 +81,7 @@ ros2 launch interbotix_xslocobot_sim xslocobot_gz_classic.launch.py robot_model:
 
 ![image](https://github.com/user-attachments/assets/5f5791b6-c531-4ad8-8ad2-708395169a28)
 
-Feel free to play around with visualizing topics in Rviz!!
+Feel free to play around with visualizing topics in Rviz!! We will show how to visualize RGB and optionally lidar topics in Rviz.
 
 We are working on a package that will run this automatically, as well as making it easy to control the robot.
 
@@ -102,7 +102,17 @@ Then, in Rviz, you can control the robot by moving the arm around and clicking "
 
 # Running Controllers
 
-Documentation on this coming soon!!
+To move the locobot base, you can publish to the `/locobot/diffdrive_controller/cmd_vel_unstamped` topic with a `geometry_msgs/msg/Twist` message! As a heads up, you can only rotate in z and move (linear) in x and y.
+
+```sh
+ros2 topic pub /locobot/diffdrive_controller/cmd_vel_unstamped geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.4}}"
+```
+
+Feel free to write a Python or C++ publisher for the controller (exercise for students).
+
+# Visualize Topics
+
+When the locobot is running, feel free to check out the topics with `ros2 topic list`. You can echo the topics with `ros2 topic echo <topic-name>` to see what is being published on that topic.
 
 # Common Issues and How to Solve Them
 
