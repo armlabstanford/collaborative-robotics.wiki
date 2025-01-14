@@ -110,6 +110,8 @@ ros2 topic pub /locobot/diffdrive_controller/cmd_vel_unstamped geometry_msgs/msg
 
 Feel free to write a Python or C++ publisher for the controller (exercise for students).
 
+Support is coming for the gripper soon!
+
 # Visualize Topics
 
 When the locobot is running, feel free to check out the topics with `ros2 topic list`. You can echo the topics with `ros2 topic echo <topic-name>` to see what is being published on that topic.
