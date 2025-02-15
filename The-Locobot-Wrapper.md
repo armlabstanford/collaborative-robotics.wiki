@@ -23,8 +23,9 @@ colcon build
 source install/setup.bash
 ```
 
+## Arm Control
 
-To run the arm wrapper:
+To run the arm wrapper (this uses [Moveit](https://moveit.picknik.ai/main/index.html)):
 
 ```
 ros2 launch locobot_wrapper arm_control.launch.py
@@ -32,3 +33,21 @@ ros2 launch locobot_wrapper arm_control.launch.py
 ```
 
 To control the robot,  you will need to publish messages to the `/arm_pose` topic to move the robot!
+
+## Base Control
+
+
+To run the base wrapper:
+
+```
+ros2 launch locobot_wrapper base_control_launch.py
+```
+
+To control the robot publish `Twist` messages to the `base_twist` topic.
+
+Example:
+
+```sh
+
+ros2 topic pub /base_twist geometry_msgs/msg/Twist "{linear: {x: 0.4, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.4}}"
+``` 
